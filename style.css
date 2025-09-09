@@ -1,0 +1,43 @@
+
+body{
+    margin: 0;
+    padding: 0 1rem;
+
+}
+
+main{
+    max-width: 56rem;
+    margin-inline: auto;
+}
+
+
+
+nav{
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    border-bottom: 1px solid black;
+    padding: 1rem 0;
+    margin-bottom: 2rem;
+
+
+    ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+        gap: 1rem;
+        li>a{
+            text-decoration: none;
+            color: rgb(0, 0, 0);
+            padding: 0.5rem 0;
+            display: inline-block;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.3s;
+
+            &:hover{
+                border-color: blue;
+            }
+        }
+    }
+
+}
